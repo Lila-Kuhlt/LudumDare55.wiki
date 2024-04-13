@@ -2,6 +2,10 @@
 - Ground
 - Player
 
-## Layer 2
+## Layer 2 - Chests
 - Chest
+- Player
+
+## Layer 3 - Doors
+- Door
 - Player
