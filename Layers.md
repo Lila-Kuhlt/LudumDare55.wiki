@@ -9,3 +9,6 @@
 ## Layer 3 - Doors
 - Door
 - Player
+
+## Layer 4 - Damage
+- Player
