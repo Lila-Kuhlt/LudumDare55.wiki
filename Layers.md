@@ -12,3 +12,7 @@
 
 ## Layer 4 - Damage
 - Player
+
+## Layer 5 - Ground
+- Ground (Mask)
+- Entities (Layer)
