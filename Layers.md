@@ -16,3 +16,7 @@
 ## Layer 5 - Ground
 - Ground (Mask)
 - Entities (Layer)
+
+## Layer 6 - Enemies
+- Projectile
+- Enemy
