@@ -17,6 +17,10 @@
 - Ground (Mask)
 - Entities (Layer)
 
-## Layer 6 - Projectile
+## Layer 6 - Projectiles hitting enemies
 - Projectile
 - Enemy
+
+## Layer 7 - Projectiles hitting players
+- Projectile
+- Player
