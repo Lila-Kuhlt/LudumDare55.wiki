@@ -17,6 +17,6 @@
 - Ground (Mask)
 - Entities (Layer)
 
-## Layer 6 - Enemies
+## Layer 6 - Projectile
 - Projectile
 - Enemy
