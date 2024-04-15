@@ -24,3 +24,7 @@
 ## Layer 7 - Projectiles hitting players
 - Projectile
 - Player
+
+## Layer 8 - Spikes
+- Spike
+- Player
